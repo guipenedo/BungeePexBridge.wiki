@@ -13,7 +13,7 @@ Change **updateInterval** to the amount of minutes between automatic database up
 If you change the default values on pex's config for 'aliases', edit the following to match your changes:
 **sexypex: tables: permissions** and **sexypex: tables: permissions_inheritance**.
 
-Here's a complete config.yml setup to work with pex:
+Here's a complete config.yml setup to work with sexypex:
 ```yaml
 
 # Choose your permissions system. (ALL UPPERCASE AS ON THE LEFT LIST)
