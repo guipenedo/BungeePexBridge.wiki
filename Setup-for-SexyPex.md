@@ -3,7 +3,7 @@ First of all make sure you have SexyPex installed on your spigot/bungee servers.
 
 Once you have setup SexyPex, please ensure that the database you're using is accessible from the computer bungeecord is running on.
 
-Player groups and permissions are fetched from the database but you need to specify group permissions on bungeecord's _config.yml_ (using the default permissions system). For example, if user testsubject is in group testgroup (on sexypex's database) then his permissions are fetched from permissions: testgroup: on bungee's config.yml. Please note that the default group is always called "default".
+Player groups and permissions are fetched from the database but **you need to specify group permissions on bungeecord's _config.yml_** (using the default permissions system). For example, if user testsubject is in group testgroup (on sexypex's database) then his permissions are fetched from permissions: testgroup: on bungee's config.yml. Please note that the default group is always called "default".
 
 
 Now, on to the actual configuration. Open _config.yml_ and set **permissionsSystem** to **SEXYPEX**.
