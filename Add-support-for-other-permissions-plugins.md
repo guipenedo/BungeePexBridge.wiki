@@ -137,4 +137,4 @@ If you added any settings, you'll need to add them to helpers/Config.java like s
 public String pex_tables_permissions = "permissions";
 public String pex_tables_permissionsInheritance = "permissions_inheritance";
 ```
-Here, the variable name needs to match the settings path. _ are replaced with . to load settings. This means that the path of "pex_tables_permissions" is "pex: tables: permissions:". The value assigned to the variable is the default value.
+Here, the variable name needs to match the settings path. **_ are replaced with . to load settings**. This means that the path of "pex_tables_permissions" is "pex: tables: permissions:". The value assigned to the variable is the default value.
