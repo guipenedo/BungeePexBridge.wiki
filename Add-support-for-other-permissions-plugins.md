@@ -151,7 +151,7 @@ pex:
     # PEX MySQL table names
     # If you didn't change the default values on pex's config for 'aliases' leave as it is
     permissions: permissions
-    permissionsInheritance: permissions_inheritance`
+    permissionsInheritance: permissions_inheritance
 ```
 If you added any settings, you'll need to add them to helpers/Config.java like so:
 ```java
