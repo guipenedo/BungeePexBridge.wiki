@@ -4,7 +4,7 @@ The following are needed to add support for a permissions plugin (if you do add 
 # 1. Implementing the PermissionsSystem interface
 
 Create a class under the permsystems package named after the permissions plugin, in this case, PermissionsEx and let it implement [PermissionSystem](https://github.com/guipenedo/BungeePexBridge/blob/master/src/me/philipsnostrum/bungeepexbridge/permsystem/PermissionSystem.java).
-Implement PermissionSystem's methods. For an example, here's how my class for PermissionsEx:
+Implement PermissionSystem's methods. For an example, here's my class for PermissionsEx:
 
 ```java
 public class PermissionsEx implements PermissionSystem {
