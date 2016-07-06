@@ -109,6 +109,11 @@ Please note that you can get a MySQL Connection using
 ```java
 BungeePexBridge.getDB().getConnection()
 ```
+Any settings particular to your permissions system need to be accessed through the main Config instance using
+```java
+BungeePexBridge.getConfig()
+```
+See below for info on adding your own config options.
 
 # 2. Main plugin class
 Assuming the class you created on 1. is called PermissionsPlugin, and the short word you chose earlier is "PEPLUGIN", you'll need to add the following if clause to the loadPermissionsSystem() method on the main plugin class.
