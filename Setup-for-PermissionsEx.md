@@ -63,3 +63,8 @@ sexypex:
     permissions: permissions
     permissions_inheritance: permissions_inheritance
 ```
+
+## Common Issues
+Make sure the table names are the actual table names PEX is using.
+
+Sometimes there are issues due to unset/incorrectly set rank ladder. Try following the instructions [here and setup a default rank ladder](https://github.com/PEXPlugins/PermissionsEx/wiki/Ranks-(Promotion-and-Demotion)).
